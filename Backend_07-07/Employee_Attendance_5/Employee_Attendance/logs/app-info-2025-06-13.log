@@ -1,0 +1,52 @@
+2025-06-13 16:53:51 [restartedMain] INFO  c.e.EmployeeAttendanceApplication - Starting EmployeeAttendanceApplication using Java 21 with PID 18692 (C:\Project\Employee_Attendance\target\classes started by 2408580 in C:\Project\Employee_Attendance)
+2025-06-13 16:53:51 [restartedMain] INFO  c.e.EmployeeAttendanceApplication - No active profile set, falling back to 1 default profile: "default"
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interface.
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-06-13 16:53:52 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-06-13 16:53:52 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-06-13 16:53:52 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 374 ms
+2025-06-13 16:53:52 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-06-13 16:53:52 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-06-13 16:53:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-06-13 16:53:52 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4567d2fb
+2025-06-13 16:53:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-06-13 16:53:52 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.0.41
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.w.s.a.s.AnnotationActionEndpointMapping - Supporting [WS-Addressing August 2004, WS-Addressing 1.0]
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.b.d.a.OptionalLiveReloadServer - LiveReload server is running on port 35729
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2025-06-13 16:53:52 [restartedMain] INFO  c.e.EmployeeAttendanceApplication - Started EmployeeAttendanceApplication in 0.996 seconds (process running for 1306.699)
+2025-06-13 16:53:52 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-06-13 16:54:30 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-06-13 16:54:30 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-06-13 16:54:30 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-06-13 16:54:30 [http-nio-8080-exec-2] INFO  c.example.service.AttendanceService - Marking attendance for employee ID: 2
+2025-06-13 16:54:30 [http-nio-8080-exec-2] INFO  c.example.service.AttendanceService - No clock-in found for today. Proceeding to clock in.
+2025-06-13 16:54:30 [http-nio-8080-exec-2] INFO  c.example.service.AttendanceService - Clock-in successful at 2025-06-13T16:54:30.755858400
+2025-06-13 16:54:56 [http-nio-8080-exec-4] INFO  c.example.service.AttendanceService - Clock-in found for today. Proceeding to clock out.
+2025-06-13 16:54:56 [http-nio-8080-exec-4] INFO  c.example.service.AttendanceService - Clock-out successful at 2025-06-13T16:54:56.616104400
+2025-06-13 16:56:32 [http-nio-8080-exec-7] INFO  c.example.service.AttendanceService - Marking attendance for employee ID: 3
+2025-06-13 16:56:32 [http-nio-8080-exec-7] INFO  c.example.service.AttendanceService - No clock-in found for today. Proceeding to clock in.
+2025-06-13 16:56:32 [http-nio-8080-exec-7] INFO  c.example.service.AttendanceService - Clock-in successful at 2025-06-13T16:56:32.403492600
+2025-06-13 16:56:35 [http-nio-8080-exec-6] INFO  c.example.service.AttendanceService - Marking attendance for employee ID: 3
+2025-06-13 16:56:35 [http-nio-8080-exec-6] WARN  c.example.service.AttendanceService - Already clocked in for today.
+2025-06-13 16:56:35 [http-nio-8080-exec-6] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [com.example.exception.AttendanceAlreadyMarkedException: You have already clocked in today.]
+2025-06-13 16:56:46 [http-nio-8080-exec-9] INFO  c.example.service.AttendanceService - Clock-in found for today. Proceeding to clock out.
+2025-06-13 16:56:46 [http-nio-8080-exec-9] INFO  c.example.service.AttendanceService - Clock-out successful at 2025-06-13T16:56:46.708811
+2025-06-13 17:25:10 [HikariPool-2:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Thread starvation or clock leap detected (housekeeper delta=22m17s837ms195µs301ns).
+2025-06-13 17:30:24 [RMI TCP Connection(34)-127.0.0.1] INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-06-13 17:30:24 [RMI TCP Connection(34)-127.0.0.1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-06-13 17:30:24 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-06-13 17:30:24 [RMI TCP Connection(34)-127.0.0.1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-06-13 17:30:24 [RMI TCP Connection(34)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-06-13 17:30:24 [RMI TCP Connection(34)-127.0.0.1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.

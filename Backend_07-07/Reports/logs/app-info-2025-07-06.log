@@ -1,0 +1,1285 @@
+2025-07-06 04:55:56 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6h25s728ms746µs).
+2025-07-06 17:38:48 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12h42m56s912ms160µs500ns).
+2025-07-06 17:39:19 [http-nio-8086-exec-3] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 3 from 2025-06-29 to 2025-07-06
+2025-07-06 17:39:19 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 3 from 2025-06-29 to 2025-07-06
+2025-07-06 17:39:23 [http-nio-8086-exec-3] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 17:39:23 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 5 for employee: 3
+2025-07-06 17:39:23 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 17:39:23 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 17:39:43 [http-nio-8086-exec-2] INFO  c.e.c.EmployeeReportController - Received request to generate PDF report for employee ID: 3
+2025-07-06 17:39:43 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching all reports for employee ID: 3
+2025-07-06 17:39:44 [http-nio-8086-exec-2] DEBUG org.hibernate.SQL - select ar1_0.report_id,ar1_0.absenteeism,ar1_0.employee_id,ar1_0.employee_name,ar1_0.end_date,ar1_0.start_date,ar1_0.total_attendance from attendance_reports ar1_0 where ar1_0.employee_id=?
+2025-07-06 17:39:44 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 17:39:44 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 17:39:44 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 17:39:44 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 17:39:44 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 17:39:44 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 17:39:44 [http-nio-8086-exec-2] INFO  c.e.s.impl.PdfGeneratorServiceImpl - Attempting to generate PDF report with title: Employee Attendance Report for ID: 3
+2025-07-06 17:39:45 [http-nio-8086-exec-2] INFO  c.e.s.impl.PdfGeneratorServiceImpl - PDF report generated successfully into ByteArrayOutputStream using iText 5.
+2025-07-06 17:41:56 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 17:42:08 [http-nio-8086-exec-4] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 17:42:08 [http-nio-8086-exec-5] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 17:42:08 [http-nio-8086-exec-5] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 17:42:08 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 17:42:08 [http-nio-8086-exec-5] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 17:42:08 [http-nio-8086-exec-4] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 17:42:08 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 6 for employee: 2
+2025-07-06 17:42:08 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 17:42:08 [http-nio-8086-exec-5] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 7 for employee: 2
+2025-07-06 17:42:08 [http-nio-8086-exec-5] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 17:42:08 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 17:42:08 [http-nio-8086-exec-5] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 17:43:15 [http-nio-8086-exec-9] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 17:43:15 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 17:43:15 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 17:43:15 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 17:43:15 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 4
+2025-07-06 17:43:15 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Yasaswini for ID: 4
+2025-07-06 17:43:39 [http-nio-8086-exec-8] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 3 from 2025-06-29 to 2025-07-06
+2025-07-06 17:43:39 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 3 from 2025-06-29 to 2025-07-06
+2025-07-06 17:43:39 [http-nio-8086-exec-8] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 17:43:39 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 8 for employee: 3
+2025-07-06 17:43:39 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 17:43:39 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 17:46:56 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 17:58:46 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m57s368ms448µs500ns).
+2025-07-06 17:59:24 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:11:01 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m44s812ms344µs200ns).
+2025-07-06 18:11:39 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:11:46 [http-nio-8086-exec-3] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-02 to 2025-07-03
+2025-07-06 18:11:46 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-02 to 2025-07-03
+2025-07-06 18:11:46 [http-nio-8086-exec-3] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 18:11:46 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 9 for employee: 2
+2025-07-06 18:11:46 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 18:11:46 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 18:11:47 [http-nio-8086-exec-2] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-02 to 2025-07-03
+2025-07-06 18:11:47 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-02 to 2025-07-03
+2025-07-06 18:11:47 [http-nio-8086-exec-2] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 18:11:47 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 10 for employee: 2
+2025-07-06 18:11:47 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 18:11:47 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 18:15:08 [http-nio-8086-exec-4] INFO  o.a.coyote.http11.Http11Processor - Error parsing HTTP request header
+ Note: further occurrences of HTTP request parsing errors will be logged at DEBUG level.
+java.lang.IllegalArgumentException: Invalid character found in method name [0x160x030x030x010xf40x010x000x010xf00x030x030x94iI0xa60x0c@0xd40xf1A.0xe2R?0xd9O0xc7e?0x0d0x0660x06P0xe9b0xf740xb30xde0xc10xaf0x8d0x000x01|0x000x000x000x010x000x020x000x030x000x040x000x050x000x060x000x070x000x080x000x090x000x0a0x000x0b0x000x0c0x000x0d0x000x0e0x000x0f0x000x100x000x110x000x120x000x130x000x140x000x150x000x160x000x170x000x180x000x190x000x1a0x000x1b0x00/0x0000x0010x0020x0030x0040x0050x0060x0070x0080x0090x00:0x00;0x00<0x00=0x00>0x00?0x00@0x00A0x00B0x00C0x00D0x00E0x00F0x00g0x00h0x00i0x00j0x00k0x00l0x00m0x000x840x000x850x000x860x000x870x000x880x000x890x000x960x000x970x000x980x000x990x000x9a0x000x9b0x000x9c0x000x9d0x000x9e0x000x9f0x000xa00x000xa10x000xa20x000xa30x000xa40x000xa50x000xa60x000xa70x000xba0x000xbb0x000xbc0x000xbd0x000xbe0x000xbf0x000xc00x000xc10x000xc20x000xc30x000xc40x000xc50x130x010x130x020x130x030x130x040x130x050xc00x010xc00x020xc00x030xc00x040xc00x050xc00x060xc00x070xc00x080xc00x090xc00x0a0xc00x0b0xc00x0c0xc00x0d0xc00x0e0xc00x0f0xc00x100xc00x110xc00x120xc00x130xc00x140xc00x150xc00x160xc00x170xc00x180xc00x190xc0#0xc0$0xc0%0xc0&0xc0'0xc0(0xc0)0xc0*0xc0+0xc0,0xc0-0xc0.0xc0/0xc000xc010xc020xc0r0xc0s0xc0t0xc0u0xc0v0xc0w0xc0x0xc0y0xc0z0xc0{0xc0|0xc0}0xc0~0xc00x7f0xc00x800xc00x810xc00x820xc00x830xc00x840xc00x850xc00x860xc00x870xc00x880xc00x890xc00x8a0xc00x8b0xc00x8c0xc00x8d0xc00x8e0xc00x8f0xc00x900xc00x910xc00x920xc00x930xc00x940xc00x950xc00x960xc00x970xc00x980xc00x990xc00x9a0xc00x9b0xcc0xa80xcc0xa90xcc0xaa0xcc0xab0xcc0xac0xcc0xad0xcc0xae0x020x000x010x00J0x000x0a0x000x0a0x000x080x000x170x000x190x000x180x000x160x000x0b0x000x040x030x000x010x020x000x0d0x0000x00.0x040x030x050x030x060x030x080x070x080x080x080x1a0x080x1b0x080x1c0x080x090x080x0a0x080x0b0x080x040x080x050x080x060x040x010x050x010x060x010x030x030x030x010x030x020x040x020x050x020x060x02...]. HTTP method names must be tokens
+	at org.apache.coyote.http11.Http11InputBuffer.parseRequestLine(Http11InputBuffer.java:403)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:271)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-07-06 18:16:39 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:21:39 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:26:39 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:31:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:36:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:41:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:46:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:51:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 18:56:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:01:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:06:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:07:56 [http-nio-8086-exec-8] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:07:56 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:07:56 [http-nio-8086-exec-8] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:07:56 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 11 for employee: 2
+2025-07-06 19:07:56 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:07:56 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 19:07:57 [http-nio-8086-exec-10] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:07:57 [http-nio-8086-exec-10] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:07:57 [http-nio-8086-exec-10] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:07:57 [http-nio-8086-exec-10] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 12 for employee: 2
+2025-07-06 19:07:57 [http-nio-8086-exec-10] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:07:57 [http-nio-8086-exec-10] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 19:11:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:12:07 [http-nio-8086-exec-2] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 3 from 2025-07-01 to 2025-07-06
+2025-07-06 19:12:07 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 3 from 2025-07-01 to 2025-07-06
+2025-07-06 19:12:07 [http-nio-8086-exec-2] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:12:07 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 13 for employee: 3
+2025-07-06 19:12:07 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 19:12:07 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 19:12:07 [http-nio-8086-exec-1] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 3 from 2025-07-01 to 2025-07-06
+2025-07-06 19:12:07 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 3 from 2025-07-01 to 2025-07-06
+2025-07-06 19:12:07 [http-nio-8086-exec-1] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:12:07 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 14 for employee: 3
+2025-07-06 19:12:07 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 19:12:08 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 19:14:02 [http-nio-8086-exec-5] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:14:02 [http-nio-8086-exec-5] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:14:02 [http-nio-8086-exec-5] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:14:02 [http-nio-8086-exec-5] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 15 for employee: 2
+2025-07-06 19:14:02 [http-nio-8086-exec-5] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:14:02 [http-nio-8086-exec-5] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 19:14:02 [http-nio-8086-exec-7] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:14:02 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:14:02 [http-nio-8086-exec-7] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:14:02 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 16 for employee: 2
+2025-07-06 19:14:02 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:14:02 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 19:16:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:18:11 [http-nio-8086-exec-9] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:18:11 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:18:11 [http-nio-8086-exec-9] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:18:11 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 17 for employee: 2
+2025-07-06 19:18:11 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:18:11 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 19:21:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:26:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:31:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:36:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:41:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:46:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:51:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:56:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 19:59:02 [http-nio-8086-exec-3] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:59:02 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:59:02 [http-nio-8086-exec-10] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:59:02 [http-nio-8086-exec-10] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:59:02 [http-nio-8086-exec-3] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:59:03 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 18 for employee: 2
+2025-07-06 19:59:03 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:59:03 [http-nio-8086-exec-10] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:59:03 [http-nio-8086-exec-10] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 19 for employee: 2
+2025-07-06 19:59:03 [http-nio-8086-exec-10] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:59:03 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 19:59:03 [http-nio-8086-exec-10] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 19:59:20 [http-nio-8086-exec-2] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:59:20 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:59:20 [http-nio-8086-exec-2] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:59:20 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 20 for employee: 2
+2025-07-06 19:59:20 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:59:20 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 19:59:20 [http-nio-8086-exec-1] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:59:20 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-01 to 2025-07-06
+2025-07-06 19:59:20 [http-nio-8086-exec-1] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 19:59:20 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 21 for employee: 2
+2025-07-06 19:59:20 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 19:59:20 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 20:01:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:06:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:11:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:16:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:21:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:26:01 [http-nio-8086-exec-7] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 20:26:01 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 20:26:01 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 20:26:02 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 20:26:02 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 4
+2025-07-06 20:26:02 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Yasaswini for ID: 4
+2025-07-06 20:26:21 [http-nio-8086-exec-6] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 20:26:21 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 20:26:21 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 20:26:21 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 20:26:21 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 4
+2025-07-06 20:26:21 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Yasaswini for ID: 4
+2025-07-06 20:26:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:31:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:33:34 [http-nio-8086-exec-8] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 20:33:34 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 2 from 2025-06-29 to 2025-07-06
+2025-07-06 20:33:34 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 20:33:34 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 20:33:34 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 4
+2025-07-06 20:33:34 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Yasaswini for ID: 4
+2025-07-06 20:33:44 [http-nio-8086-exec-3] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 3 from 2025-06-29 to 2025-07-06
+2025-07-06 20:33:44 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 3 from 2025-06-29 to 2025-07-06
+2025-07-06 20:33:44 [http-nio-8086-exec-3] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 20:33:44 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 22 for employee: 3
+2025-07-06 20:33:44 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 3
+2025-07-06 20:33:44 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Chaitanya for ID: 3
+2025-07-06 20:35:03 [http-nio-8086-exec-2] ERROR c.e.exception.GlobalExceptionHandler - An unexpected error occurred: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"
+org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:301)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.resolveArgument(AbstractNamedValueMethodArgumentResolver.java:136)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at com.example.security.JwtFilter.doFilterInternal(JwtFilter.java:44)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:114)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NumberFormatException: For input string: "null"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.valueOf(Integer.java:989)
+	at org.springframework.util.NumberUtils.parseNumber(NumberUtils.java:201)
+	at org.springframework.beans.propertyeditors.CustomNumberEditor.setAsText(CustomNumberEditor.java:115)
+	at org.springframework.beans.TypeConverterDelegate.doConvertTextValue(TypeConverterDelegate.java:439)
+	at org.springframework.beans.TypeConverterDelegate.doConvertValue(TypeConverterDelegate.java:412)
+	at org.springframework.beans.TypeConverterDelegate.convertIfNecessary(TypeConverterDelegate.java:161)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:80)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:53)
+	at org.springframework.validation.DataBinder.convertIfNecessary(DataBinder.java:867)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:293)
+	... 131 common frames omitted
+2025-07-06 20:35:03 [http-nio-8086-exec-2] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"]
+2025-07-06 20:36:50 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:41:51 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:46:51 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:51:51 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:53:35 [http-nio-8086-exec-1] ERROR c.e.exception.GlobalExceptionHandler - An unexpected error occurred: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"
+org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:301)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.resolveArgument(AbstractNamedValueMethodArgumentResolver.java:136)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at com.example.security.JwtFilter.doFilterInternal(JwtFilter.java:44)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:114)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NumberFormatException: For input string: "null"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.valueOf(Integer.java:989)
+	at org.springframework.util.NumberUtils.parseNumber(NumberUtils.java:201)
+	at org.springframework.beans.propertyeditors.CustomNumberEditor.setAsText(CustomNumberEditor.java:115)
+	at org.springframework.beans.TypeConverterDelegate.doConvertTextValue(TypeConverterDelegate.java:439)
+	at org.springframework.beans.TypeConverterDelegate.doConvertValue(TypeConverterDelegate.java:412)
+	at org.springframework.beans.TypeConverterDelegate.convertIfNecessary(TypeConverterDelegate.java:161)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:80)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:53)
+	at org.springframework.validation.DataBinder.convertIfNecessary(DataBinder.java:867)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:293)
+	... 131 common frames omitted
+2025-07-06 20:53:35 [http-nio-8086-exec-1] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"]
+2025-07-06 20:56:51 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 20:57:09 [http-nio-8086-exec-4] ERROR c.e.exception.GlobalExceptionHandler - An unexpected error occurred: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"
+org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:301)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.resolveArgument(AbstractNamedValueMethodArgumentResolver.java:136)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at com.example.security.JwtFilter.doFilterInternal(JwtFilter.java:44)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:114)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NumberFormatException: For input string: "null"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.valueOf(Integer.java:989)
+	at org.springframework.util.NumberUtils.parseNumber(NumberUtils.java:201)
+	at org.springframework.beans.propertyeditors.CustomNumberEditor.setAsText(CustomNumberEditor.java:115)
+	at org.springframework.beans.TypeConverterDelegate.doConvertTextValue(TypeConverterDelegate.java:439)
+	at org.springframework.beans.TypeConverterDelegate.doConvertValue(TypeConverterDelegate.java:412)
+	at org.springframework.beans.TypeConverterDelegate.convertIfNecessary(TypeConverterDelegate.java:161)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:80)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:53)
+	at org.springframework.validation.DataBinder.convertIfNecessary(DataBinder.java:867)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:293)
+	... 131 common frames omitted
+2025-07-06 20:57:09 [http-nio-8086-exec-4] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"]
+2025-07-06 20:58:28 [http-nio-8086-exec-5] ERROR c.e.exception.GlobalExceptionHandler - An unexpected error occurred: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"
+org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:301)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.resolveArgument(AbstractNamedValueMethodArgumentResolver.java:136)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:227)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:181)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:125)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:119)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at com.example.security.JwtFilter.doFilterInternal(JwtFilter.java:44)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:319)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:240)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:114)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.NumberFormatException: For input string: "null"
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Integer.parseInt(Integer.java:662)
+	at java.base/java.lang.Integer.valueOf(Integer.java:989)
+	at org.springframework.util.NumberUtils.parseNumber(NumberUtils.java:201)
+	at org.springframework.beans.propertyeditors.CustomNumberEditor.setAsText(CustomNumberEditor.java:115)
+	at org.springframework.beans.TypeConverterDelegate.doConvertTextValue(TypeConverterDelegate.java:439)
+	at org.springframework.beans.TypeConverterDelegate.doConvertValue(TypeConverterDelegate.java:412)
+	at org.springframework.beans.TypeConverterDelegate.convertIfNecessary(TypeConverterDelegate.java:161)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:80)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:53)
+	at org.springframework.validation.DataBinder.convertIfNecessary(DataBinder.java:867)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:293)
+	... 131 common frames omitted
+2025-07-06 20:58:28 [http-nio-8086-exec-5] WARN  o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - Resolved [org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'managerId': Failed to convert value of type 'java.lang.String' to required type 'int'; For input string: "null"]
+2025-07-06 21:01:51 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:06:51 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:11:18 [http-nio-8086-exec-7] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 1 from 2025-06-26 to 2025-07-06
+2025-07-06 21:11:18 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 1 from 2025-06-26 to 2025-07-06
+2025-07-06 21:11:18 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:11:18 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:11:18 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:11:18 [http-nio-8086-exec-7] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:11:51 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:12:02 [http-nio-8086-exec-6] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 1 from 2025-07-05 to 2025-07-06
+2025-07-06 21:12:02 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 1 from 2025-07-05 to 2025-07-06
+2025-07-06 21:12:02 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:12:02 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:12:02 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:12:02 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:16:04 [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-07-06 21:16:04 [Thread-1] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application REPORT-SERVICE with eureka with status DOWN
+2025-07-06 21:16:04 [Thread-1] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1751816764282, current=DOWN, previous=UP]
+2025-07-06 21:16:04 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086: registering service...
+2025-07-06 21:16:04 [Thread-1] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-06 21:16:04 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:16:04 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-07-06 21:16:04 [Thread-1] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:16:04 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - registration status: 204
+2025-07-06 21:16:04 [Thread-1] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-06 21:16:04 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-07-06 21:16:04 [Thread-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-07-06 21:16:04 [Thread-1] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025-07-06 21:16:07 [Thread-1] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025-07-06 21:16:07 [DiscoveryClient-%d] WARN  c.n.discovery.TimedSupervisorTask - task supervisor shutting down, can't accept the task
+2025-07-06 21:16:07 [Thread-1] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - deregister  status: 200
+2025-07-06 21:16:07 [Thread-1] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2025-07-06 21:16:08 [restartedMain] INFO  com.example.ReportsApplication - Starting ReportsApplication using Java 21.0.6 with PID 20236 (C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports\target\classes started by 2408642 in C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports)
+2025-07-06 21:16:08 [restartedMain] INFO  com.example.ReportsApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-06 21:16:09 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-06 21:16:09 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 1 JPA repository interface.
+2025-07-06 21:16:09 [restartedMain] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=e3b20f84-332c-33ad-ac2e-0af303f3507c
+2025-07-06 21:16:09 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8086 (http)
+2025-07-06 21:16:09 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:16:09 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-06 21:16:09 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-06 21:16:09 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-06 21:16:09 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1711 ms
+2025-07-06 21:16:09 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-06 21:16:09 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-07-06 21:16:09 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-06 21:16:09 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2025-07-06 21:16:09 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@25d28cc4
+2025-07-06 21:16:09 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2025-07-06 21:16:09 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-06 21:16:09 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-07-06 21:16:09 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-06 21:16:09 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-06 21:16:09 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-06 21:16:10 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-06 21:16:10 [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-07-06 21:16:10 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'EMPALMS-1' URL not provided. Will try picking an instance via load-balancing.
+2025-07-06 21:16:10 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'Employee-Attendance' URL not provided. Will try picking an instance via load-balancing.
+2025-07-06 21:16:10 [restartedMain] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'securityConfig' defined in file [C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports\target\classes\com\example\security\SecurityConfig.class]: Failed to instantiate [com.example.security.SecurityConfig$$SpringCGLIB$$0]: Constructor threw exception
+2025-07-06 21:16:10 [restartedMain] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception thrown from ApplicationListener handling ContextClosedEvent
+org.springframework.beans.factory.BeanCreationNotAllowedException: Error creating bean with name 'meterRegistryCloser': Singleton bean creation not allowed while singletons of this factory are in destruction (Do not request a bean from a BeanFactory in a destroy method implementation!)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:303)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.event.AbstractApplicationEventMulticaster.retrieveApplicationListeners(AbstractApplicationEventMulticaster.java:267)
+	at org.springframework.context.event.AbstractApplicationEventMulticaster.getApplicationListeners(AbstractApplicationEventMulticaster.java:223)
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:145)
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:454)
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:460)
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:387)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1163)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.cloud.context.named.NamedContextFactory.destroy(NamedContextFactory.java:114)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:798)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:748)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1474)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:707)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1467)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1219)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:640)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351)
+	at com.example.ReportsApplication.main(ReportsApplication.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+2025-07-06 21:16:10 [restartedMain] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception thrown from ApplicationListener handling ContextClosedEvent
+org.springframework.beans.factory.BeanCreationNotAllowedException: Error creating bean with name 'meterRegistryCloser': Singleton bean creation not allowed while singletons of this factory are in destruction (Do not request a bean from a BeanFactory in a destroy method implementation!)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:303)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.event.AbstractApplicationEventMulticaster.retrieveApplicationListeners(AbstractApplicationEventMulticaster.java:267)
+	at org.springframework.context.event.AbstractApplicationEventMulticaster.getApplicationListeners(AbstractApplicationEventMulticaster.java:223)
+	at org.springframework.context.event.SimpleApplicationEventMulticaster.multicastEvent(SimpleApplicationEventMulticaster.java:145)
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:454)
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:460)
+	at org.springframework.context.support.AbstractApplicationContext.publishEvent(AbstractApplicationContext.java:387)
+	at org.springframework.context.support.AbstractApplicationContext.doClose(AbstractApplicationContext.java:1163)
+	at org.springframework.context.support.AbstractApplicationContext.close(AbstractApplicationContext.java:1126)
+	at org.springframework.cloud.context.named.NamedContextFactory.destroy(NamedContextFactory.java:114)
+	at org.springframework.beans.factory.support.DisposableBeanAdapter.destroy(DisposableBeanAdapter.java:211)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroyBean(DefaultSingletonBeanRegistry.java:798)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingleton(DefaultSingletonBeanRegistry.java:748)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingleton(DefaultListableBeanFactory.java:1474)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.destroySingletons(DefaultSingletonBeanRegistry.java:707)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.destroySingletons(DefaultListableBeanFactory.java:1467)
+	at org.springframework.context.support.AbstractApplicationContext.destroyBeans(AbstractApplicationContext.java:1219)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:640)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351)
+	at com.example.ReportsApplication.main(ReportsApplication.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+2025-07-06 21:16:10 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-06 21:16:10 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2025-07-06 21:16:10 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2025-07-06 21:16:10 [restartedMain] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2025-07-06 21:16:10 [restartedMain] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-07-06 21:16:10 [restartedMain] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'securityConfig' defined in file [C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports\target\classes\com\example\security\SecurityConfig.class]: Failed to instantiate [com.example.security.SecurityConfig$$SpringCGLIB$$0]: Constructor threw exception
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:321)
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:309)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1222)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1188)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1123)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351)
+	at com.example.ReportsApplication.main(ReportsApplication.java:12)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.example.security.SecurityConfig$$SpringCGLIB$$0]: Constructor threw exception
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:222)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:145)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:318)
+	... 24 common frames omitted
+Caused by: java.lang.Error: Unresolved compilation problem: 
+
+	at com.example.security.SecurityConfig.<init>(SecurityConfig.java:17)
+	at com.example.security.SecurityConfig$$SpringCGLIB$$0.<init>(<generated>)
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.springframework.beans.BeanUtils.instantiateClass(BeanUtils.java:209)
+	... 26 common frames omitted
+2025-07-06 21:16:38 [restartedMain] INFO  com.example.ReportsApplication - Starting ReportsApplication using Java 21.0.6 with PID 20236 (C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports\target\classes started by 2408642 in C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports)
+2025-07-06 21:16:38 [restartedMain] INFO  com.example.ReportsApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 11 ms. Found 1 JPA repository interface.
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=e3b20f84-332c-33ad-ac2e-0af303f3507c
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8086 (http)
+2025-07-06 21:16:39 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:16:39 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-06 21:16:39 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-06 21:16:39 [restartedMain] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 734 ms
+2025-07-06 21:16:39 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-06 21:16:39 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-06 21:16:39 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Starting...
+2025-07-06 21:16:39 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@60744581
+2025-07-06 21:16:39 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Start completed.
+2025-07-06 21:16:39 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-06 21:16:39 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-07-06 21:16:39 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-06 21:16:39 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-06 21:16:39 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-06 21:16:39 [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'EMPALMS-1' URL not provided. Will try picking an instance via load-balancing.
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'Employee-Attendance' URL not provided. Will try picking an instance via load-balancing.
+2025-07-06 21:16:39 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+2025-07-06 21:16:40 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 12282c1d-8782-431d-b652-f077910a14c8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-07-06 21:16:40 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-07-06 21:16:40 [restartedMain] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025-07-06 21:16:40 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-07-06 21:16:40 [restartedMain] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025-07-06 21:16:40 [restartedMain] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025-07-06 21:16:40 [restartedMain] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1751816800345 with initial instances count: 5
+2025-07-06 21:16:40 [restartedMain] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application REPORT-SERVICE with eureka with status UP
+2025-07-06 21:16:40 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1751816800348, current=UP, previous=STARTING]
+2025-07-06 21:16:40 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086: registering service...
+2025-07-06 21:16:40 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:16:40 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8086 (http) with context path '/'
+2025-07-06 21:16:40 [restartedMain] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8086
+2025-07-06 21:16:40 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - registration status: 204
+2025-07-06 21:16:40 [restartedMain] INFO  com.example.ReportsApplication - Started ReportsApplication in 1.677 seconds (process running for 80842.112)
+2025-07-06 21:16:40 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-07-06 21:17:31 [http-nio-8086-exec-1] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-06 21:17:31 [http-nio-8086-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-07-06 21:17:31 [http-nio-8086-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 9 ms
+2025-07-06 21:18:37 [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-07-06 21:18:37 [Thread-7] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application REPORT-SERVICE with eureka with status DOWN
+2025-07-06 21:18:37 [Thread-7] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1751816917776, current=DOWN, previous=UP]
+2025-07-06 21:18:37 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086: registering service...
+2025-07-06 21:18:37 [Thread-7] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-06 21:18:37 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:18:37 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-07-06 21:18:37 [Thread-7] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:18:37 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - registration status: 204
+2025-07-06 21:18:37 [Thread-7] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-06 21:18:37 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown initiated...
+2025-07-06 21:18:37 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-3 - Shutdown completed.
+2025-07-06 21:18:37 [Thread-7] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025-07-06 21:18:40 [Thread-7] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025-07-06 21:18:40 [DiscoveryClient-%d] WARN  c.n.discovery.TimedSupervisorTask - task supervisor shutting down, can't accept the task
+2025-07-06 21:18:40 [Thread-7] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - deregister  status: 200
+2025-07-06 21:18:40 [Thread-7] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2025-07-06 21:18:40 [restartedMain] INFO  com.example.ReportsApplication - Starting ReportsApplication using Java 21.0.6 with PID 20236 (C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports\target\classes started by 2408642 in C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports)
+2025-07-06 21:18:40 [restartedMain] INFO  com.example.ReportsApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 1 JPA repository interface.
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=e3b20f84-332c-33ad-ac2e-0af303f3507c
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8086 (http)
+2025-07-06 21:18:41 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:18:41 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-06 21:18:41 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-06 21:18:41 [restartedMain] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 607 ms
+2025-07-06 21:18:41 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-06 21:18:41 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-06 21:18:41 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Starting...
+2025-07-06 21:18:41 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@329c980b
+2025-07-06 21:18:41 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Start completed.
+2025-07-06 21:18:41 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-06 21:18:41 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-07-06 21:18:41 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-06 21:18:41 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-06 21:18:41 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-06 21:18:41 [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'EMPALMS-1' URL not provided. Will try picking an instance via load-balancing.
+2025-07-06 21:18:41 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'Employee-Attendance' URL not provided. Will try picking an instance via load-balancing.
+2025-07-06 21:18:42 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+2025-07-06 21:18:42 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 095f111d-bab8-4e42-800d-43e11d74e842
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-07-06 21:18:42 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-07-06 21:18:42 [restartedMain] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025-07-06 21:18:42 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-07-06 21:18:42 [restartedMain] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025-07-06 21:18:42 [restartedMain] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025-07-06 21:18:42 [restartedMain] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1751816922476 with initial instances count: 6
+2025-07-06 21:18:42 [restartedMain] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application REPORT-SERVICE with eureka with status UP
+2025-07-06 21:18:42 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1751816922478, current=UP, previous=STARTING]
+2025-07-06 21:18:42 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086: registering service...
+2025-07-06 21:18:42 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:18:42 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8086 (http) with context path '/'
+2025-07-06 21:18:42 [restartedMain] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8086
+2025-07-06 21:18:42 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - registration status: 204
+2025-07-06 21:18:42 [restartedMain] INFO  com.example.ReportsApplication - Started ReportsApplication in 1.555 seconds (process running for 80964.249)
+2025-07-06 21:18:42 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-07-06 21:18:52 [File Watcher] INFO  o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener - Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-07-06 21:18:52 [Thread-18] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Unregistering application REPORT-SERVICE with eureka with status DOWN
+2025-07-06 21:18:52 [Thread-18] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1751816932129, current=DOWN, previous=UP]
+2025-07-06 21:18:52 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086: registering service...
+2025-07-06 21:18:52 [Thread-18] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-07-06 21:18:52 [tomcat-shutdown] INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:18:52 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-07-06 21:18:52 [Thread-18] INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:18:52 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - registration status: 204
+2025-07-06 21:18:52 [Thread-18] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-07-06 21:18:52 [Thread-18] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown initiated...
+2025-07-06 21:18:52 [Thread-18] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-4 - Shutdown completed.
+2025-07-06 21:18:52 [Thread-18] INFO  c.netflix.discovery.DiscoveryClient - Shutting down DiscoveryClient ...
+2025-07-06 21:18:55 [Thread-18] INFO  c.netflix.discovery.DiscoveryClient - Unregistering ...
+2025-07-06 21:18:55 [Thread-18] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - deregister  status: 200
+2025-07-06 21:18:55 [Thread-18] INFO  c.netflix.discovery.DiscoveryClient - Completed shut down of DiscoveryClient
+2025-07-06 21:18:55 [restartedMain] INFO  com.example.ReportsApplication - Starting ReportsApplication using Java 21.0.6 with PID 20236 (C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports\target\classes started by 2408642 in C:\Users\2408642\Downloads\workingBackend (1)\BeforeFrontend 2\Reports)
+2025-07-06 21:18:55 [restartedMain] INFO  com.example.ReportsApplication - No active profile set, falling back to 1 default profile: "default"
+2025-07-06 21:18:55 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-07-06 21:18:55 [restartedMain] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 15 ms. Found 1 JPA repository interface.
+2025-07-06 21:18:55 [restartedMain] INFO  o.s.cloud.context.scope.GenericScope - BeanFactory id=e3b20f84-332c-33ad-ac2e-0af303f3507c
+2025-07-06 21:18:55 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8086 (http)
+2025-07-06 21:18:55 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:18:55 [restartedMain] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-06 21:18:55 [restartedMain] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.41]
+2025-07-06 21:18:55 [restartedMain] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-07-06 21:18:55 [restartedMain] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 707 ms
+2025-07-06 21:18:56 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-07-06 21:18:56 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-07-06 21:18:56 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Starting...
+2025-07-06 21:18:56 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@11a3bc80
+2025-07-06 21:18:56 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-5 - Start completed.
+2025-07-06 21:18:56 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-07-06 21:18:56 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-07-06 21:18:56 [restartedMain] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-07-06 21:18:56 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-07-06 21:18:56 [restartedMain] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-07-06 21:18:56 [restartedMain] WARN  o.s.b.d.a.OptionalLiveReloadServer - Unable to start LiveReload server
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'EMPALMS-1' URL not provided. Will try picking an instance via load-balancing.
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.c.o.FeignClientFactoryBean - For 'Employee-Attendance' URL not provided. Will try picking an instance via load-balancing.
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 17 endpoints beneath base path '/actuator'
+2025-07-06 21:18:56 [restartedMain] WARN  o.s.b.a.s.s.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d678907d-ce93-47b5-9d65-25243fedb094
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.c.n.e.c.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+2025-07-06 21:18:56 [restartedMain] WARN  o.s.c.l.c.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.c.n.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+2025-07-06 21:18:56 [restartedMain] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Disable delta property : false
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Application is null : false
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Application version is -1: true
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - The response status is 200
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 30
+2025-07-06 21:18:56 [restartedMain] INFO  c.n.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1751816936636 with initial instances count: 6
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.c.n.e.s.EurekaServiceRegistry - Registering application REPORT-SERVICE with eureka with status UP
+2025-07-06 21:18:56 [restartedMain] INFO  c.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1751816936638, current=UP, previous=STARTING]
+2025-07-06 21:18:56 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086: registering service...
+2025-07-06 21:18:56 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8086"]
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8086 (http) with context path '/'
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.c.n.e.s.EurekaAutoServiceRegistration - Updating port to 8086
+2025-07-06 21:18:56 [DiscoveryClient-InstanceInfoReplicator-%d] INFO  c.netflix.discovery.DiscoveryClient - DiscoveryClient_REPORT-SERVICE/LTIN617629.cts.com:report-service:8086 - registration status: 204
+2025-07-06 21:18:56 [restartedMain] INFO  com.example.ReportsApplication - Started ReportsApplication in 1.413 seconds (process running for 80978.393)
+2025-07-06 21:18:56 [restartedMain] INFO  o.s.b.d.a.ConditionEvaluationDeltaLoggingListener - Condition evaluation unchanged
+2025-07-06 21:19:05 [http-nio-8086-exec-1] INFO  o.a.c.c.C.[Tomcat-1].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-06 21:19:05 [http-nio-8086-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-07-06 21:19:05 [http-nio-8086-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 6 ms
+2025-07-06 21:19:05 [http-nio-8086-exec-1] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 2 from 2025-07-04 to 2025-07-06
+2025-07-06 21:19:05 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 2 from 2025-07-04 to 2025-07-06
+2025-07-06 21:19:05 [http-nio-8086-exec-1] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 21:19:05 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 23 for employee: 2
+2025-07-06 21:19:05 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:19:05 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:19:16 [http-nio-8086-exec-2] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 1 from 2025-07-04 to 2025-07-06
+2025-07-06 21:19:16 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 1 from 2025-07-04 to 2025-07-06
+2025-07-06 21:19:16 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:19:16 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:19:16 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:19:16 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:21:35 [http-nio-8086-exec-4] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 1 from 2025-07-04 to 2025-07-06
+2025-07-06 21:21:35 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 1 from 2025-07-04 to 2025-07-06
+2025-07-06 21:21:35 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:21:35 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:21:35 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:21:35 [http-nio-8086-exec-4] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:22:55 [http-nio-8086-exec-6] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 1 from 2025-07-04 to 2025-07-06
+2025-07-06 21:22:55 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 1 from 2025-07-04 to 2025-07-06
+2025-07-06 21:22:55 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:22:55 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:22:55 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:22:55 [http-nio-8086-exec-6] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:23:56 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:26:30 [http-nio-8086-exec-8] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 1 from 2025-07-04 to 2025-07-06
+2025-07-06 21:26:30 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 1 from 2025-07-04 to 2025-07-06
+2025-07-06 21:26:30 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:26:30 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:26:30 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:26:30 [http-nio-8086-exec-8] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:26:57 [http-nio-8086-exec-9] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 5 from 2025-07-04 to 2025-07-06
+2025-07-06 21:26:57 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 5 from 2025-07-04 to 2025-07-06
+2025-07-06 21:26:57 [http-nio-8086-exec-9] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 21:26:57 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 24 for employee: 5
+2025-07-06 21:26:57 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:26:57 [http-nio-8086-exec-9] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:28:56 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:33:56 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:38:58 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:43:58 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:48:58 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 21:51:30 [http-nio-8086-exec-1] INFO  c.e.c.EmployeeReportController - Generating report for manager ID: 1 from 2025-06-29 to 2025-07-06
+2025-07-06 21:51:30 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 1 from 2025-06-29 to 2025-07-06
+2025-07-06 21:51:31 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:51:31 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:51:31 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:51:31 [http-nio-8086-exec-1] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:51:39 [http-nio-8086-exec-2] INFO  c.e.c.EmployeeReportController - Received request to generate PDF report for manager ID: 1 from 2025-06-29 to 2025-07-06
+2025-07-06 21:51:39 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Fetching attendance records for manager ID: 1 from 2025-06-29 to 2025-07-06
+2025-07-06 21:51:39 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 2
+2025-07-06 21:51:39 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Sai Charan for ID: 2
+2025-07-06 21:51:39 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:51:39 [http-nio-8086-exec-2] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 21:51:39 [http-nio-8086-exec-2] INFO  c.e.s.impl.PdfGeneratorServiceImpl - Attempting to generate PDF report with title: Attendance Report for Manager ID: 1
+2025-07-06 21:51:39 [http-nio-8086-exec-2] INFO  c.e.s.impl.PdfGeneratorServiceImpl - PDF report generated successfully into ByteArrayOutputStream using iText 5.
+2025-07-06 21:51:58 [http-nio-8086-exec-3] INFO  c.e.c.EmployeeReportController - Received request to generate report for employee ID: 5 from 2025-06-29 to 2025-07-06
+2025-07-06 21:51:58 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generating report for employee ID: 5 from 2025-06-29 to 2025-07-06
+2025-07-06 21:51:58 [http-nio-8086-exec-3] DEBUG org.hibernate.SQL - insert into attendance_reports (absenteeism,employee_id,employee_name,end_date,start_date,total_attendance) values (?,?,?,?,?,?)
+2025-07-06 21:51:58 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Generated and saved report with ID: 25 for employee: 5
+2025-07-06 21:51:58 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Attempting to fetch employee details for ID: 5
+2025-07-06 21:51:58 [http-nio-8086-exec-3] INFO  c.e.s.i.AttendanceReportServiceImpl - Successfully fetched employee name: Rakesh for ID: 5
+2025-07-06 22:53:30 [HikariPool-5:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Thread starvation or clock leap detected (housekeeper delta=1h1m32s956ms797µs100ns).
+2025-07-06 22:55:20 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:00:20 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:05:20 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:10:20 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:15:20 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:20:20 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:22:46 [HikariPool-5:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-5 - Thread starvation or clock leap detected (housekeeper delta=1m45s780ms768µs300ns).
+2025-07-06 23:26:36 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:31:36 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:36:36 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:41:36 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:46:36 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:51:36 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+2025-07-06 23:56:36 [AsyncResolver-bootstrap-executor-%d] INFO  c.n.d.s.r.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
